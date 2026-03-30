@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NeFetus/NeFetus.vcxproj" Id="9a43f2e5-7f21-41a1-9a9b-7b906951085b" />
+</Solution>
